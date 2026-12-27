@@ -2,6 +2,8 @@
 
 A simple, lightweight web page for displaying daily Islamic prayer times.
 
+**[Open Prayer Times →](https://juicysunrise.github.io/Praytime/)**
+
 ## About
 
 Prayer Times is an earlier personal project built to provide a straightforward way to view daily prayer schedules.
